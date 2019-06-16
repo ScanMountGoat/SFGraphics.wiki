@@ -1,4 +1,3 @@
-# Creating Renderable Models
 Model rendering is done using the GenericMesh<T> class, which greatly simplifies drawing geometry.
 Simply create a GenericMesh<T> object using a collection of vertices and optional indices to draw
 the geometry using a custom or generated shader.
