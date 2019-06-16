@@ -1,5 +1,3 @@
-# Textures
-
 ## Texture Format Basics
 How the raw image data is structured is largely irrelevant. OpenGL will assume the provided data is
 of the given format and dimensions and attempt to read it as such. Provided correct format
